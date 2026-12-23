@@ -1,19 +1,34 @@
-# Gaspari.github.io
-# Bienvenue sur mon portfolio GitHub ! 👋
+# Portfolio de Gaspari Mekogtso Labissinie
 
-## À propos de moi
-Bonjour ! Je suis **Gaspari Mekogtso Labissinie**, étudiant en génie informatique à l'Université Laval, passionné par la programmation, l'électronique, et les mathématiques.
+Étudiant en génie informatique à l'Université Laval, passionné par la programmation, l'électronique et les mathématiques.
+
+**[Voir le portfolio en ligne](https://gaspari19.github.io/Gaspari.github.io/)** : chaque projet a sa démo à essayer dans le navigateur.
+
+## Projets
+
+| Projet | Technologies | Contexte |
+|---|---|---|
+| Gestion d'un parking de 3 places | Circuit logique simulé dans Digital | Électronique numérique |
+| Analyseur de spectre FFT | C, FreeRTOS, STM32, Python | Projet de cours en équipe de deux |
+| Processeur 12 bits à pipeline | Logisim-Evolution, assembleur | Projet de cours, première étape réalisée seul |
+| [Jeu Quixo](https://github.com/Gaspari19/Phase-3-Quixo) | Python | Réalisé avec philixxim |
+| [Casse-briques sur carte Zybo](https://github.com/philixxim/casse-brique_camera_zybo) | VHDL | Équipe de quatre, moteur de jeu |
+| Robot auto-équilibré | Python, NumPy, Pygame | En cours, réalisé seul |
+| Mario Sokoban | C, SDL 1.2 | Réalisé seul |
+| Simulateur de lame vibrante | Python, NumPy, Matplotlib, Tkinter | Projet de cours, réalisé seul |
 
 ## Compétences
-- 🔧 **Programmation** : Python, Arduino, Git/GitHub,C++, Html,CSS
-- ⚡ **Électronique** : Circuits logiques, impression PCB (Altium Designer)
-- 🌐 **Langues** : Français, Anglais
 
-## Projets phares
-- [🎮 Projet Quixo](https://github.com/Gaspari19/Phase-3-Quixo.git) : Développement d'un jeu de société robotisé en Python.
-- [🚗 Gestion de parking automatisée](lien_vers_projet) : Utilisation d'Arduino et de circuits logiques pour gérer une station de parking.
+- **Programmation :** Python, C, C++, Arduino, VHDL, HTML, CSS, Git et GitHub
+- **Électronique :** circuits intégrés, logique numérique, conception de PCB
+- **Logiciels :** Altium Designer, LTspice, Matlab, Digital, Logisim
+- **Langues :** français, anglais
 
-## Me contacter
-- 📫 **Email** : glmek1@ulaval.ca
-- 🌍 **LinkedIn** : [Lien vers votre profil LinkedIn](https://www.linkedin.com/in/labissinie-gaspari-mekogtso-a69aba339/)
+## Le site
 
+Une seule page, `index.html`, en HTML, CSS et JavaScript, sans bibliothèque. Les démos sont des versions simplifiées des projets, refaites pour cette page.
+
+## Contact
+
+- Courriel : [glmek1@ulaval.ca](mailto:glmek1@ulaval.ca)
+- LinkedIn : [Gaspari Mekogtso Labissinie](https://www.linkedin.com/in/labissinie-gaspari-mekogtso-a69aba339/)
