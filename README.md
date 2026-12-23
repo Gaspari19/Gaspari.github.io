@@ -13,9 +13,9 @@
 | Processeur 12 bits à pipeline | Logisim-Evolution, assembleur | Projet de cours, première étape réalisée seul |
 | [Jeu Quixo](https://github.com/Gaspari19/Phase-3-Quixo) | Python | Réalisé avec philixxim |
 | [Casse-briques sur carte Zybo](https://github.com/philixxim/casse-brique_camera_zybo) | VHDL | Équipe de quatre, moteur de jeu |
-| Robot auto-équilibré | Python, NumPy, Pygame | En cours, réalisé seul |
+| [Robot auto-équilibré](https://github.com/Gaspari19/robot-auto-equilibre) | Python, NumPy, Pygame | En cours, réalisé seul |
 | Mario Sokoban | C, SDL 1.2 | Réalisé seul |
-| Simulateur de lame vibrante | Python, NumPy, Matplotlib, Tkinter | Projet de cours, réalisé seul |
+| [Simulateur de lame vibrante](https://github.com/Gaspari19/lame-vibrante) | Python, NumPy, Matplotlib, Tkinter | Projet de cours, réalisé seul |
 
 ## Compétences
 
