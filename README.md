@@ -11,11 +11,11 @@
 | Gestion d'un parking de 3 places | Circuit logique simulé dans Digital | Électronique numérique |
 | Analyseur de spectre FFT | C, FreeRTOS, STM32, Python | Projet de cours en équipe de deux |
 | Processeur 12 bits à pipeline | Logisim-Evolution, assembleur | Projet de cours, première étape réalisée seul |
-| [Jeu Quixo](https://github.com/Gaspari19/Phase-3-Quixo) | Python | Réalisé avec philixxim |
-| [Casse-briques sur carte Zybo](https://github.com/philixxim/casse-brique_camera_zybo) | VHDL | Équipe de quatre, moteur de jeu |
-| [Robot auto-équilibré](https://github.com/Gaspari19/robot-auto-equilibre) | Python, NumPy, Pygame | En cours, réalisé seul |
-| Mario Sokoban | C, SDL 1.2 | Réalisé seul |
 | [Simulateur de lame vibrante](https://github.com/Gaspari19/lame-vibrante) | Python, NumPy, Matplotlib, Tkinter | Projet de cours, réalisé seul |
+| [Jeu Quixo](https://github.com/Gaspari19/Phase-3-Quixo) | Python | Réalisé avec philixxim |
+| [Casse-briques sur carte Zybo](https://github.com/Gaspari19/casse-briques-vhdl) | VHDL | Projet de cours en équipe de quatre, moteur de jeu |
+| [Robot auto-équilibré](https://github.com/Gaspari19/robot-auto-equilibre) | Python, NumPy, Pygame | Projet personnel, en cours |
+| [Mario Sokoban](https://github.com/Gaspari19/mario-sokoban) | C, SDL 1.2 | Projet personnel |
 
 ## Compétences
 
