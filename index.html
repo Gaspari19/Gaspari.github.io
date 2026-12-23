@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Portfolio de Gaspari</title>
-<meta name="description" content="Portfolio personnel en français d'un étudiant en génie informatique. La page s'ouvre sur un parking de trois places vu du dessus, où l'on fait entrer et sortir des voitures, puis présente huit projets avec chacun une démo à essayer (Quixo contre l'ordinateur, casse-briques, moteur de robot, processeur pas à pas, Sokoban, analyseur de fréquences, lame qui vibre), des compétences et un contact. Style signalisation routière, bleu, blanc et jaune.">
+<meta name="description" content="Portfolio personnel en français d'un étudiant en génie informatique. La page s'ouvre sur un robot à roues que l'on pousse et qui garde son équilibre, puis présente huit projets avec chacun une démo à essayer (parking de trois places, Quixo contre l'ordinateur, casse-briques, moteur de robot, processeur pas à pas, Sokoban, analyseur de fréquences, lame qui vibre), des compétences et un contact. Style signalisation routière, bleu, blanc et jaune.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#0a1a3f);--ink:light-dark(#0c1d47,#eef3ff);--soft:light-dark(#44527a,#b9c6ea);--line:light-dark(#0c1d47,#5f7cc9);--blue:light-dark(#1450d2,#123fa6);--link:light-dark(#1450d2,#ffd60a);--yel:#ffd60a;--red:#ff5a43}
@@ -33,8 +33,8 @@ main .btn{border-color:var(--ink);color:var(--ink)}main .btn.y{border-color:var(
 article .wide{flex-basis:100%}figure{margin:22px 0 0;display:flex;gap:18px;align-items:flex-end}figure img{width:min(190px,45%);height:auto;border-radius:10px}figure.wide{display:block}figure.wide img{display:block;width:100%;background:#fff;border:1px solid #b9c6ea}figure.wide figcaption{margin-top:8px}figcaption{flex:1;font-size:15px;color:var(--soft)}
 #qx .k{cursor:pointer}#qx g:focus{outline:none}#qx g:focus-visible .f{stroke:#ff5a43;stroke-width:5}#br{touch-action:pan-y}
 .row{display:flex;flex-wrap:wrap;gap:12px}
-#lot{display:block;width:100%;height:auto;border-radius:14px}
-.ctl{margin-top:14px;align-items:center}#msg{flex:1 1 200px;font-weight:600}
+#lot,#bal{display:block;width:100%;height:auto;border-radius:14px}
+.ctl{margin-top:14px;align-items:center}
 article{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center;padding:clamp(32px,4.5vw,60px) 0;border-top:4px solid var(--line)}
 .lead{margin:16px 0 32px;font-size:19px}
 article p{margin-top:14px}article .t{font-weight:600;color:var(--soft)}
@@ -49,7 +49,7 @@ dl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin:36
 dt{font-weight:800;font-size:21px;padding-top:14px;border-top:4px solid #0c1d47}dd{margin:8px 0 0}
 .end{background:var(--blue);color:#fff}.end p{margin:16px 0 26px;font-size:19px}
 footer{margin-top:52px;font-size:15px}
-#st g{transition:opacity .3s}
+.top .note{font-size:15px;margin:10px 0 0}
 @media(max-width:860px){.top,article{grid-template-columns:minmax(0,1fr)}dl{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:980px){#pp{grid-template-columns:repeat(2,minmax(0,1fr))}#pp li:first-child{grid-column:1/-1}}
 @media(max-width:560px){#pp{grid-template-columns:minmax(0,1fr)}#pp li:first-child{grid-column:auto}}
@@ -65,7 +65,17 @@ footer{margin-top:52px;font-size:15px}
 <p>Étudiant en génie informatique, passionné par la programmation, l'électronique et les mathématiques.</p>
 <div class="row"><a class="btn y" href="#projets">Voir mes projets</a><a class="btn" href="#contact">Me contacter</a></div></div>
 <div>
-<svg id="lot" viewBox="0 0 680 470" role="img" aria-label="Parking de trois places vu du dessus, avec un afficheur du nombre de places libres">
+<svg id="bal" viewBox="0 0 680 470" role="img" aria-label="Robot à roues qui garde son équilibre quand on le pousse"></svg>
+<div class="row ctl"><button class="btn y" id="bag">Pousser à gauche</button><button class="btn y" id="bad">Pousser à droite</button><button class="btn" id="bac">Couper l'équilibre</button><span class="msg" id="bam" role="status">En équilibre.</span></div>
+<p class="note">Simulation écrite pour ce site, avec les dimensions de mon <a href="#robot">projet de robot</a>, encore en cours.</p>
+</div></div></div></header>
+
+<main>
+<section class="band" id="projets"><div class="in"><h2>Projets</h2><p class="lead">Chaque projet a sa démo à essayer. Ce sont des versions simplifiées, refaites pour cette page.</p>
+<article><div><h3>Gestion d'un parking de 3 places</h3><p class="t">Électronique numérique, simulé dans Digital</p>
+<p>Un séquenceur synchrone suit le nombre de places libres et l'affiche. Une voiture qui entre (E1) en retire une, une voiture qui sort (E2) en rend une.</p>
+<p>Le compteur 74163 ne sait compter que vers le haut. Pour retirer une place, le circuit calcule donc la valeur précédente et la charge dans le compteur. Un décodeur 74138, des multiplexeurs et des bascules D complètent le montage.</p></div>
+<div><svg id="lot" viewBox="0 0 680 470" role="img" aria-label="Parking de trois places vu du dessus, avec un afficheur du nombre de places libres">
 <defs><clipPath id="c"><rect width="680" height="470" rx="14"/></clipPath></defs>
 <g clip-path="url(#c)">
 <rect width="680" height="470" fill="#0b2a78"/><rect y="292" width="680" height="136" fill="#09215f"/>
@@ -78,15 +88,7 @@ footer{margin-top:52px;font-size:15px}
 <g id="seg"></g>
 <text id="lab" x="589" y="240" fill="#fff" font-family="Overpass,Arial" font-weight="600" font-size="19" text-anchor="middle"></text></g>
 </g></svg>
-<div class="row ctl"><button class="btn y" id="e1">Faire entrer</button><button class="btn" id="e2">Faire sortir</button><span id="msg" role="status"></span></div>
-</div></div></div></header>
-
-<main>
-<section class="band" id="projets"><div class="in"><h2>Projets</h2><p class="lead">Chaque projet a sa démo à essayer. Ce sont des versions simplifiées, refaites pour cette page.</p>
-<article><div><h3>Gestion d'un parking de 3 places</h3><p class="t">Électronique numérique, simulé dans Digital</p>
-<p>Un séquenceur synchrone suit le nombre de places libres et l'affiche. Une voiture qui entre (E1) en retire une, une voiture qui sort (E2) en rend une.</p>
-<p>Le compteur 74163 ne sait compter que vers le haut. Pour retirer une place, le circuit calcule donc la valeur précédente et la charge dans le compteur. Un décodeur 74138, des multiplexeurs et des bascules D complètent le montage.</p><a href="#lot">Essayer la démo en haut de page</a></div>
-<svg class="pic" viewBox="0 0 560 330" role="img" aria-label="Diagramme d'état : quatre états de 0 à 3 places libres, reliés par E1 et E2"><rect width="560" height="330" fill="#0b2a78"/><g id="st" font-family="Overpass,Arial" text-anchor="middle"></g></svg></article>
+<div class="row ctl"><button class="btn y" id="e1">Faire entrer</button><button class="btn" id="e2">Faire sortir</button><span class="msg" id="msg" role="status"></span></div></div></article>
 <article><div><h3>Analyseur de spectre FFT</h3><p class="t">C, FreeRTOS et Python, réalisé en équipe de deux</p>
 <p>Une carte STM32 échantillonne un signal 8000 fois par seconde, calcule sa FFT de 1024 points et affiche le spectre. Une interface sur PC reçoit les mesures et pilote la carte.</p>
 <p>La FFT est écrite sans bibliothèque. Projet du cours GIF-3002, Université Laval, automne 2026.</p>
@@ -105,7 +107,7 @@ footer{margin-top:52px;font-size:15px}
 <a href="https://github.com/philixxim/casse-brique_camera_zybo">Voir le code du casse-briques</a></div>
 <div><svg class="pic" id="br" viewBox="0 0 560 360" role="img" aria-label="Casse-briques : déplacez la raquette à la souris, au doigt ou avec les flèches du clavier"></svg><div class="row ctl"><button class="btn y" id="brb">Lancer la balle</button><span class="msg" id="brm" role="status"></span></div></div></article>
 <div class="perso"><h2>Autres projets</h2><ul id="pp">
-<li><h3>Robot auto-équilibré</h3><p class="t">Python, NumPy et Pygame, en cours</p><div class="demo"><svg class="pic" id="rb" viewBox="0 0 560 300" role="img" aria-label="Robot posé sur un support, roue dans le vide, avec les courbes de vitesse et de courant de son moteur"></svg><div class="row ctl"><button class="btn y" id="rbb">Démarrer le moteur</button><label class="rg"><span>Tension <output id="rbo"></output></span><input type="range" id="rbk" min="-12" max="12" step="0.5" value="6"></label><span class="msg" id="rbm" role="status"></span></div></div><p>Je mène seul ce projet de robot sur roues, qui devra garder l'équilibre de lui-même. J'ai établi ses équations et celles de son moteur, et je construis le simulateur. Il ne tient pas encore en équilibre : les prochaines étapes sont la simulation de la chute, puis la commande.</p><p>La démo fait tourner le modèle du moteur, à vide.</p><a href="https://github.com/Gaspari19/robot-auto-equilibre">Voir le code du robot</a></li>
+<li id="robot"><h3>Robot auto-équilibré</h3><p class="t">Python, NumPy et Pygame, en cours</p><div class="demo"><svg class="pic" id="rb" viewBox="0 0 560 300" role="img" aria-label="Robot posé sur un support, roue dans le vide, avec les courbes de vitesse et de courant de son moteur"></svg><div class="row ctl"><button class="btn y" id="rbb">Démarrer le moteur</button><label class="rg"><span>Tension <output id="rbo"></output></span><input type="range" id="rbk" min="-12" max="12" step="0.5" value="6"></label><span class="msg" id="rbm" role="status"></span></div></div><p>Je mène seul ce projet de robot sur roues, qui devra garder l'équilibre de lui-même. J'ai établi ses équations et celles de son moteur, et je construis le simulateur. Mon simulateur ne gère pas encore l'équilibre : les prochaines étapes sont la simulation de la chute, puis la commande. Le robot en haut de page montre le but à atteindre.</p><p>La démo fait tourner le modèle du moteur, à vide.</p><a href="https://github.com/Gaspari19/robot-auto-equilibre">Voir le code du robot</a></li>
 <li><h3>Mario Sokoban</h3><p class="t">C et SDL 1.2, 2022</p><div class="demo"><svg class="pic" id="so" viewBox="0 0 560 300" role="img" aria-label="Niveau de Sokoban avec des caisses et leurs cibles"></svg><div class="row ctl"><button class="btn y ar" data-d="-1" aria-label="Aller à gauche"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path transform="rotate(180 12 12)" d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button class="btn y ar" data-d="-12" aria-label="Aller en haut"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path transform="rotate(-90 12 12)" d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button class="btn y ar" data-d="12" aria-label="Aller en bas"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path transform="rotate(90 12 12)" d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button class="btn y ar" data-d="1" aria-label="Aller à droite"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path transform="rotate(0 12 12)" d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button class="btn" id="sou">Annuler</button><button class="btn" id="sor">Recommencer</button><span class="msg" id="som" role="status"></span></div></div><p>Un jeu de réflexion en 25 niveaux, où l'on pousse des caisses sur des objectifs. J'ai écrit tout le code moi-même, à partir de l'énoncé d'un TP d'OpenClassrooms. La démo reprend quatre de ses niveaux.</p></li>
 <li><h3>Simulateur de lame vibrante</h3><p class="t">Python, NumPy, Matplotlib et Tkinter, 2026</p><div class="demo"><svg class="pic" id="la" viewBox="0 0 560 300" role="img" aria-label="Lame fixée à un mur, et courbe du mouvement de son extrémité"></svg><div class="row ctl"><button class="btn y" id="lap">Déposer la masse</button><label class="rg"><span>Masse <output id="lmo"></output></span><input type="range" id="lma" min="5" max="200" step="5" value="50"></label><span class="msg" id="lam" role="status"></span></div></div><p>Un projet de cours que j'ai réalisé seul. L'application calcule comment une lame se déforme quand on y dépose une masse, puis compare le résultat aux mesures d'un vrai prototype. À 50 g, elle prévoit la position finale à 0,5 % près. La démo est ralentie 4 fois et simplifiée au mouvement principal ; la déformation est amplifiée.</p><a href="https://github.com/Gaspari19/lame-vibrante">Voir le code du simulateur</a></li>
 </ul></div>
@@ -143,11 +145,6 @@ function draw(){
   $('lab').textContent=n>1?'places libres':n?'place libre':'complet';
   $('msg').textContent=n==0?'Parking plein, la barrière reste fermée.':n==3?'Parking vide.':n==1?'Il reste une place.':'Il reste deux places.';
   $('e1').disabled=n==0;$('e2').disabled=n==3;
-  $('st').innerHTML=[0,1,2,3].map(i=>{const x=74+i*137.3,on=i==n;
-    return (i<3?`<path d="M${x+20} 118Q${x+68} 62 ${x+113} 112" fill="none" stroke="#fff" stroke-width="4"/><path d="M${x+118} 119l-17-5 11-11z" fill="#fff"/><text x="${x+68}" y="70" fill="#fff" font-size="20" font-weight="600">E2</text>
-<path d="M${x+117} 212Q${x+68} 268 ${x+24} 218" fill="none" stroke="#ffd60a" stroke-width="4"/><path d="M${x+19} 211l17 5-11 11z" fill="#ffd60a"/><text x="${x+68}" y="276" fill="#ffd60a" font-size="20" font-weight="600">E1</text>`:'')+
-    `<circle cx="${x}" cy="165" r="46" fill="${on?'#ff5a43':'#1450d2'}" stroke="#fff" stroke-width="4"/><text x="${x}" y="182" fill="${on?'#041238':'#fff'}" font-size="46" font-weight="800">${i}</text>`}).join('')+
-    `<text x="280" y="312" fill="#fff" font-size="23">En rouge : les places libres en haut de page</text>`;
 }
 async function go(g,k){if(calm)return;await g.animate(k.map(t=>({transform:t})),{duration:1100,easing:'ease-in-out'}).finished}
 function add(i){const g=document.createElementNS('http://www.w3.org/2000/svg','g');g.innerHTML=car(COL[turn++%3]);g.style.transform=at(X[i],Y,0);$('cars').append(g);bays[i]=g;return g}
@@ -166,6 +163,47 @@ function loop(el,step){
   const kick=()=>{if(on&&seen&&!id)id=requestAnimationFrame(tick)};
   const io=new IntersectionObserver(e=>{seen=e.at(-1).isIntersecting;last=performance.now();kick()});io.observe(el);
   return{start(){if(!on){on=true;last=performance.now()}kick()},stop(){on=false},get on(){return on}};
+}
+// --- Robot en équilibre : simulation écrite pour ce site ---
+// Pendule inversé sur roues (équations non linéaires) avec les paramètres du projet, moteur limité à 12 V.
+// Commande par retour d'état, quatre pôles placés à -5 rad/s.
+{
+  const M=.5,m=.3,l=.12,g=9.81,fv=.05,J=.002+m*l*l,ml=m*l,R=2.85,K=.0369,rr=.05,A=ml*g/J,B=ml/J,P=5;
+  const kx=P**4/A,kv=4*P**3/A,kd=(4*P+kv)/B,kp=(6*P*P+A+kx)/B,el=$('bal');
+  let a=0,w=0,x=0,v=0,V=0,on=true,down=false;
+  function step(dt){
+    const s=Math.sin(a),c=Math.cos(a);let f=0;V=0;
+    if(on){
+      const u=kp*a+kd*w+kx*x+kv*v,al=(ml*g*s-ml*c*u)/J,F0=(M+m)*u+ml*(al*c-w*w*s)+fv*v;
+      V=Math.max(-12,Math.min(12,F0*rr/K*R+K*v/rr));f=K*(V-K*v/rr)/R/rr;
+    }
+    const p=f-fv*v+ml*w*w*s,q=ml*g*s,D=(M+m)*J-ml*ml*c*c;
+    v+=(p*J-ml*c*q)/D*dt;w+=((M+m)*q-ml*c*p)/D*dt;x+=v*dt;a+=w*dt;
+  }
+  const nb=(q,d)=>{const t=q.toFixed(d);return(Number(t)?t:(0).toFixed(d)).replace('.',',').replace('-','−')};
+  function draw(){
+    const cam=Math.sign(x)*Math.max(0,Math.abs(x)-.27),X=340+(x-cam)*1000,d=a*180/Math.PI,o=340-cam*1000;
+    const ray=t=>{const q=t*Math.PI/180;return `M${(X+252*Math.sin(q)).toFixed(1)} ${(350-252*Math.cos(q)).toFixed(1)}L${(X+(t%30?266:274)*Math.sin(q)).toFixed(1)} ${(350-(t%30?266:274)*Math.cos(q)).toFixed(1)}`};
+    el.innerHTML=bg('#ffd60a',680,470)+`<path d="${[-30,-20,-10,0,10,20,30].map(ray).join('')}" stroke="#0c1d47" stroke-width="5" stroke-linecap="round"/>`+
+    `<g transform="translate(${X.toFixed(1)} 350) rotate(${d.toFixed(2)})"><path d="M0-216V-238" stroke="#0c1d47" stroke-width="6"/><circle cy="-240" r="9" fill="#ff5a43"/><rect x="-74" y="-216" width="148" height="206" rx="22" fill="#1450d2"/><path d="M36-216h16a22 22 0 0 1 22 22V-32a22 22 0 0 1-22 22H36z" fill="#0c1d47" opacity=".25"/><rect x="-54" y="-194" width="108" height="62" rx="12" fill="#041238"/><circle cx="-23" cy="-163" r="11" fill="#fff"/><circle cx="23" cy="-163" r="11" fill="#fff"/><path d="M-50-108H26M-50-86H0" stroke="#fff" stroke-width="9" stroke-linecap="round"/></g>`+
+    `<rect y="400" width="680" height="70" fill="#0c1d47"/><path d="${seq(41,i=>{const q=o+(i-20)*50;return q<0||q>680?'':`M${q.toFixed(1)} 400v${i==20?16:9}`})}" stroke="#6fa0ff" stroke-width="4"/>`+
+    `<g transform="translate(${X.toFixed(1)} 350) rotate(${(x/rr*180/Math.PI).toFixed(1)})"><circle r="50" fill="#041238"/><circle r="30" fill="#fff"/><path d="M0-27V27M-27 0H27" stroke="#041238" stroke-width="6"/><circle r="9" fill="#ff5a43"/></g>`+
+    `<g ${F} font-size="25" fill="#fff"><text x="24" y="450">Angle ${nb(d,1)}°</text><text x="340" y="450" text-anchor="middle">Position ${nb(x*100,0)} cm</text><text x="656" y="450" text-anchor="end">Moteur ${nb(V,1)} V</text></g>`;
+    $('bag').disabled=$('bad').disabled=down;
+    say('bac',down?'Relever le robot':on?"Couper l'équilibre":"Rétablir l'équilibre");
+  }
+  const L=loop(el,dt=>{
+    for(let n=Math.max(1,Math.round(dt*2000)),k=0;k<n;k++){step(dt/n);if(Math.abs(a)>1.5){a=Math.sign(a)*1.5;w=v=V=0;down=true;say('bam',on?'Poussé trop fort, il est tombé.':'Sans correction, il tombe en moins d\'une seconde.');draw();return false}}
+    if(on&&Math.abs(a)+Math.abs(w)+Math.abs(x)*3+Math.abs(v)<.006){a=w=x=v=V=0;say('bam','En équilibre.');draw();return false}
+    draw();
+  });
+  const push=d=>{w+=d;say('bam',on?'Le moteur rattrape le robot.':'');draw();L.start()};
+  $('bag').onclick=()=>push(-1.5);$('bad').onclick=()=>push(1.5);
+  $('bac').onclick=()=>{
+    if(down){a=w=x=v=V=0;down=false;on=true;say('bam','En équilibre.');return draw()}
+    on=!on;if(on)say('bam','Le moteur rattrape le robot.');else{say('bam','Équilibre coupé.');w+=.12}L.start();
+  };
+  draw();if(!calm)setTimeout(()=>{if(!L.on&&!a&&!w&&!down&&on)push(1)},900);
 }
 // --- Quixo : le visiteur joue X, l'ordinateur joue O ---
 {
