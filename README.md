@@ -8,7 +8,7 @@
 
 | Projet | Technologies | Contexte |
 |---|---|---|
-| Gestion d'un parking de 3 places | Circuit logique simulé dans Digital | Électronique numérique |
+| [Gestion d'un parking de 3 places](https://github.com/Gaspari19/parking-3-places) | Circuit logique simulé dans Digital | Électronique numérique, réalisé seul |
 | Analyseur de spectre FFT | C, FreeRTOS, STM32, Python | Projet de cours en équipe de deux |
 | Processeur 12 bits à pipeline | Logisim-Evolution, assembleur | Projet de cours, première étape réalisée seul |
 | [Simulateur de lame vibrante](https://github.com/Gaspari19/lame-vibrante) | Python, NumPy, Matplotlib, Tkinter | Projet de cours, réalisé seul |
